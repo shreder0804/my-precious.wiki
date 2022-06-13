@@ -34,7 +34,7 @@ Commit Message Rule
 |PASS|파라메터를 넘기는 처리||
 
 
-## esLint 규칙
+## esLint / prettier 규칙
 * next/core-web-vitals를 따릅니다.
 ```json
 //.eslintrc.json
