@@ -2,7 +2,7 @@
 - 팀
   - [Worklog](https://github.com/shreder0804/my-precious/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
   - [Rule](https://github.com/shreder0804/my-precious/wiki/Rule)
-- 기획
+- Planning
   - [Requirements](https://github.com/shreder0804/my-precious/wiki/Requirements)
   - [DB schema](https://github.com/shreder0804/my-precious/wiki/DB-Schema)
   - [Wireframe](https://github.com/shreder0804/my-precious/wiki/Wireframe)
