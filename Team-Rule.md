@@ -107,7 +107,8 @@ Commit Message Rule
 |feature|feature/구현기능 이름 <br/> feature/login|dev에 병합|
 |hotfix|hotfix/이슈번호 <br/> hotfix/#911|메인에 병합|
 
-![](https://user-images.githubusercontent.com/61301574/131607944-412f6d1e-b851-4d0a-9e2b-2eff09bc9e5e.jpeg)
+![](https://user-images.githubusercontent.com/69352020/173363619-c90b1953-1868-4d82-8527-5eadd03edfb4.PNG)
+
 
 ## PR 형식
 
