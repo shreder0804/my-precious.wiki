@@ -35,7 +35,7 @@ Commit Message Rule
 
 
 ## esLint / prettier 규칙
-* ESLint : next/core-web-vitals를 따릅니다.
+### ESLint : next/core-web-vitals를 따릅니다.
 ```json
 //.eslintrc.json
 {
@@ -77,7 +77,7 @@ Commit Message Rule
 }
 ```
 
-* Prettier 및 기타 규칙
+### Prettier 및 기타 규칙
 - 오직 single quote만 사용
 - 세미콜론 허용
 - 탭 사용 x
