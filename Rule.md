@@ -22,6 +22,15 @@ Resolves : #issue, ...(해결한 이슈)
 See also : #issue, ...(참고 이슈)
 ```
 
+커밋 메시지 예시
+```
+Fix : 랜딩 페이지 레이아웃 수정
+
+모바일에 맞춰 랜딩 페이지 레이아웃을 반응형으로 수정함
+
+Resolves: #116
+```
+
 ### Type Commit
 |Type|Description|Note|
 |------|---|---|
