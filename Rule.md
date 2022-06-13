@@ -9,6 +9,17 @@
   - 어떻게 보다는 무엇과 왜를 설명
   - 오타 수정 = `Fix typo`
 
+- 커밋 메시지 구조
+```
+type(타입) : title(제목)
+
+body(본문, 생략 가능)
+
+Resolves : #issue, ...(해결한 이슈 , 생략 가능)
+
+See also : #issue, ...(참고 이슈, 생략 가능)
+```
+
 ### Type Commit
 |Type|Description|Note|
 |------|---|---|
