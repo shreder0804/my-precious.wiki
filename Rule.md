@@ -11,13 +11,15 @@
 
 커밋 메시지 구조
 ```
+<필수사항>
 type(타입) : title(제목)
 
-body(본문, 생략 가능)
+<선택사항>
+body(본문)
 
-Resolves : #issue, ...(해결한 이슈 , 생략 가능)
+Resolves : #issue, ...(해결한 이슈)
 
-See also : #issue, ...(참고 이슈, 생략 가능)
+See also : #issue, ...(참고 이슈)
 ```
 
 ### Type Commit
