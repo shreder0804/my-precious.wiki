@@ -9,5 +9,5 @@
   - [API Document](https://github.com/shreder0804/my-precious/wiki/API-Documents)
   - [Stack](https://github.com/shreder0804/my-precious/wiki/Stack)
   - [Flow Chart](https://github.com/shreder0804/my-precious/wiki/Flow-Chart)
-- [참고 링크](https://github.com/shreder0804/my-precious/wiki/References)
+- [참고 자료](https://github.com/shreder0804/my-precious/wiki/References)
 - [트러블 슈팅](https://github.com/shreder0804/my-precious/wiki/TroubleShooting)
