@@ -1,0 +1,5 @@
+- nextjs
+- typescript
+- sass
+- eslint
+- prettier
