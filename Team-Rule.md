@@ -34,8 +34,8 @@ Commit Message Rule
 |PASS|파라메터를 넘기는 처리||
 
 
-## Lint 규칙
-* semistandard 를 따릅니다.
+## esLint 규칙
+* next/core-web-vitals를 따릅니다.
 
 주요 규칙
 - space는 두 칸, 탭 사용 x
