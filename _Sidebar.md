@@ -1,5 +1,5 @@
 - [Home](https://github.com/shreder0804/my-precious/wiki)
-- 팀
+- About
   - [Worklog](https://github.com/shreder0804/my-precious/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
   - [Rule](https://github.com/shreder0804/my-precious/wiki/Rule)
 - Planning
