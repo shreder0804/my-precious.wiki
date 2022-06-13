@@ -1,5 +1,5 @@
 # References:
-|Topic|URL|
+|Topic|URL(새창 열기 ctrl+클릭)|
 |:---:|:---:|
 |npm 특정버전 설치하기|https://wedul.site/138|
 |[NVM] Node.js 버전 변경하기|https://codepathfinder.com/entry/NVM-Nodejs-%EB%B2%84%EC%A0%84-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0|
