@@ -174,10 +174,13 @@ ex) Github 소셜 로그인 기능이 필요
 
 
 
-## 변수 이름 - Camel-case 
+## 변수 이름 - camelCase
 - clientLogin
 
-## 파일 & 생성자 이름 - Pascal-case 
+## css id, class 이름 - kebab-case
+- client-login
+
+## 파일 & 생성자, 컴포넌트 이름 - PascalCase
 - ClientSide
 
 ## node & npm 버전 통일 
