@@ -10,4 +10,4 @@
   - [Stack](https://github.com/shreder0804/my-precious/wiki/Stack)
   - [Flow Chart](https://github.com/shreder0804/my-precious/wiki/Flow-Chart)
 - [References](https://github.com/shreder0804/my-precious/wiki/References)
-- [TroubleShooting](https://github.com/shreder0804/my-precious/wiki/TroubleShooting)
+- [Trouble Shooting](https://github.com/shreder0804/my-precious/wiki/Trouble-Shooting)
