@@ -1,6 +1,8 @@
 # References:
 |Topic|URL|
 |:---:|:---:|
+|npm 특정버전 설치하기|https://wedul.site/138|
+|[NVM] Node.js 버전 변경하기|https://codepathfinder.com/entry/NVM-Nodejs-%EB%B2%84%EC%A0%84-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0|
 |next.js + typescript 프로젝트 시작하기|https://velog.io/@got1000/BlogFE-1-next.js-typescript-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0|
 |[Next.js 11] Typescript, Prettier, ESLint 통합하기 with VSCode|https://webruden.tistory.com/914|
 |Next.js + typescript에서 sass 적용하기|https://blog.pumpkin-raccoon.com/69|
