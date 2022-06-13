@@ -78,12 +78,12 @@ Commit Message Rule
 ```
 
 ### Prettier 및 기타 규칙
-- 오직 single quote만 사용
-- 세미콜론 허용
+- 오직 `single quote`만 사용
+- `세미콜론` 허용
 - 탭 사용 x
-- space는 두 칸
+- space는 `두 칸`
 - 여러 줄 사용 시, 후행 콤마 사용
-- 80글자 이상 자동 줄바꿈
+- `80글자 이상` 자동 줄바꿈
 - var 사용 금지
 ```json
 //.prettierrc
