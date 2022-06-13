@@ -177,7 +177,7 @@ ex) Github 소셜 로그인 기능이 필요
 ## 변수 이름 - camelCase
 - clientLogin
 
-## css id, class 이름 - kebab-case
+## CSS id, class 이름 - kebab-case
 - client-login
 
 ## 파일 & 생성자, 컴포넌트 이름 - PascalCase
