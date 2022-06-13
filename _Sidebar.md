@@ -1,0 +1,13 @@
+- [홈](https://github.com/shreder0804/my-precious/wiki)
+- 팀
+  - [Worklog](https://github.com/shreder0804/my-precious/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
+  - [Team Rule](https://github.com/shreder0804/my-precious/wiki/Team-Rule)
+- 기획
+  - [Requirements](https://github.com/shreder0804/my-precious/wiki/Requirements)
+  - [DB schema](https://github.com/shreder0804/my-precious/wiki/DB-Schema)
+  - [Wireframe](https://github.com/shreder0804/my-precious/wiki/Wireframe)
+  - [API Document](https://github.com/shreder0804/my-precious/wiki/API-Documents)
+  - [Stack](https://github.com/shreder0804/my-precious/wiki/Stack)
+  - [Flow Chart](https://github.com/shreder0804/my-precious/wiki/Flow-Chart)
+- [기술 레퍼런스](https://github.com/shreder0804/my-precious/wiki/References)
+- [트러블 슈팅](https://github.com/shreder0804/my-precious/wiki/TroubleShooting)
